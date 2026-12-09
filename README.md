@@ -4,7 +4,7 @@
 
 Hey umarfarooq-oct!
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+Mona here. I'm done preparing your exercise. Hope you enjoy! 💚 and thanks.
 
 Remember, it's self-paced so feel free to take a break! ☕️
 
